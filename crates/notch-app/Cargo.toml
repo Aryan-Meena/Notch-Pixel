@@ -1,0 +1,8 @@
+[package]
+name = "notch-app"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+core-state = { path = "../core-state" }
+shell-win32 = { path = "../shell-win32" }

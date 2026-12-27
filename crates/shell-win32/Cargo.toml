@@ -1,0 +1,9 @@
+[package]
+name = "shell-win32"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+core-state = { path = "../core-state" }
+render-dcomp = { path = "../render-dcomp" }
+windows-sys.workspace = true
